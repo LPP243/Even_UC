@@ -24,3 +24,17 @@ $env:JWT_SECRET="UneCleSecreteTresLonguePourSignerLesJetonsJWT2026!"
 Ouvrir le dossier evenuc-android avec Android Studio
 Lancer l'émulateur
 Faire run
+
+## pour log in, faire ces comandes dans Even_UC\evenuc-api:
+## mettre le couriel désiré, et le bon password (tous les utilisateurs créer par défaut on le password "Password123!"
+
+$loginBody = @{
+    courriel   = "lea.roy@etudiant.ca"
+    motDePasse = "Password123!"
+} | ConvertTo-Json
+
+Invoke-WebRequest -UseBasicParsing `
+    -Uri "http://localhost:8080/api/auth/connexion" `
+    -Method POST `
+    -ContentType "application/json" `
+    -Body $loginBody

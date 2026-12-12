@@ -5,9 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class EvenucApiApplication {
-
-	static void main(String[] args) {
-		SpringApplication.run(EvenucApiApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(EvenucApiApplication.class, args);
+    }
 }

@@ -1,12 +1,12 @@
 -- 1. UTILISATEURS (2 ORGANISATEURS + 4 ETUDIANTS)
 -- Mot de passe en clair pour tous les comptes de test : Password123!
 INSERT INTO utilisateur (nom, courriel, mot_de_passe, role) VALUES
-('Club Techno', 'techno@collegeuniversel.ca', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ORGANISATEUR'),
-('Association Sportive', 'sport@collegeuniversel.ca', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ORGANISATEUR'),
-('Léa Roy', 'lea.roy@etudiant.ca', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ETUDIANT'),
-('Karim Benali', 'karim.benali@etudiant.ca', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ETUDIANT'),
-('Alice Tremblay', 'alice.tremblay@etudiant.ca', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ETUDIANT'),
-('Sam Côté', 'sam.cote@etudiant.ca', '$2a$10$N9qo8uLOickgx2ZMRZoMyeIjZAgcfl7p92ldGxad68LJZdL17lhWy', 'ETUDIANT');
+('Club Techno', 'techno@collegeuniversel.ca', '$2a$10$7zXXG3zqFPMOIy09.aGQJenwkrpsVijqV6Mv2d8zDgSQwXMd858VW', 'ORGANISATEUR'),
+('Association Sportive', 'sport@collegeuniversel.ca', '$2a$10$7zXXG3zqFPMOIy09.aGQJenwkrpsVijqV6Mv2d8zDgSQwXMd858VW', 'ORGANISATEUR'),
+('Léa Roy', 'lea.roy@etudiant.ca', '$2a$10$7zXXG3zqFPMOIy09.aGQJenwkrpsVijqV6Mv2d8zDgSQwXMd858VW', 'ETUDIANT'),
+('Karim Benali', 'karim.benali@etudiant.ca', '$2a$10$7zXXG3zqFPMOIy09.aGQJenwkrpsVijqV6Mv2d8zDgSQwXMd858VW', 'ETUDIANT'),
+('Alice Tremblay', 'alice.tremblay@etudiant.ca', '$2a$10$7zXXG3zqFPMOIy09.aGQJenwkrpsVijqV6Mv2d8zDgSQwXMd858VW', 'ETUDIANT'),
+('Sam Côté', 'sam.cote@etudiant.ca', '$2a$10$7zXXG3zqFPMOIy09.aGQJenwkrpsVijqV6Mv2d8zDgSQwXMd858VW', 'ETUDIANT');
 
 -- 2. CATEGORIES (5 catégories)
 INSERT INTO categorie (nom) VALUES
