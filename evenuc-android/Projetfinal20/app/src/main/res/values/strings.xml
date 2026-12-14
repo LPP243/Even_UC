@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ÉvénUC</string>
+
+    <!-- Navigation -->
+    <string name="nav_evenements">Événements</string>
+    <string name="nav_connexion">Connexion</string>
+    <string name="nav_mes_inscriptions">Mes inscriptions</string>
+    <string name="nav_mes_evenements">Mes événements</string>
+    <string name="nav_creer">Créer</string>
+    <string name="nav_profil">Profil</string>
+
+    <!-- Erreurs réseau et session -->
+    <string name="erreur_reseau">Impossible de joindre le serveur</string>
+    <string name="erreur_inconnue">Une erreur inattendue est survenue</string>
+    <string name="erreur_session_expiree">Votre session a expiré. Veuillez vous reconnecter.</string>
+    <string name="erreur_identifiant_invalide">Identifiant d\'événement invalide</string>
+
+    <!-- Authentification -->
+    <string name="auth_titre_connexion">Connexion à ÉvénUC</string>
+    <string name="auth_titre_inscription">Créer un compte ÉvénUC</string>
+    <string name="auth_mode_connexion">Connexion</string>
+    <string name="auth_mode_inscription">Inscription</string>
+    <string name="auth_champ_nom">Nom complet</string>
+    <string name="auth_champ_courriel">Courriel</string>
+    <string name="auth_champ_mot_de_passe">Mot de passe</string>
+    <string name="auth_label_role">Type de compte</string>
+    <string name="auth_role_etudiant">Étudiant</string>
+    <string name="auth_role_organisateur">Organisateur</string>
+    <string name="auth_btn_se_connecter">Se connecter</string>
+    <string name="auth_btn_sinscrire">S\'inscrire</string>
+    <string name="auth_succes_connexion">Bienvenue, %1$s !</string>
+    <string name="auth_succes_inscription">Compte créé avec succès. Bienvenue, %1$s !</string>
+    <string name="auth_err_nom_requis">Le nom est obligatoire</string>
+    <string name="auth_err_courriel_requis">Le courriel est obligatoire</string>
+    <string name="auth_err_courriel_invalide">Format de courriel invalide</string>
+    <string name="auth_err_mdp_requis">Le mot de passe est obligatoire</string>
+    <string name="auth_err_mdp_court">Le mot de passe doit contenir au moins 8 caractères</string>
+    <string name="auth_err_role_requis">Veuillez sélectionner un rôle</string>
+
+    <!-- Liste des événements -->
+    <string name="evenements_titre">Événements à venir</string>
+    <string name="evenements_recherche_hint">Rechercher par titre ou lieu…</string>
+    <string name="evenements_categorie_toutes">Toutes les catégories</string>
+    <string name="evenements_vide">Aucun événement trouvé.</string>
+    <string name="evenements_places_restantes">%1$d places</string>
+    <string name="evenements_une_place_restante">1 place</string>
+    <string name="evenements_complet">COMPLET</string>
+
+    <!-- Détail d'un événement -->
+    <string name="detail_titre_ecran">Détail de l\'événement</string>
+    <string name="detail_label_description">Description</string>
+    <string name="detail_aucune_description">Aucune description fournie.</string>
+    <string name="detail_label_lieu">Lieu</string>
+    <string name="detail_label_debut">Début</string>
+    <string name="detail_label_fin">Fin</string>
+    <string name="detail_label_capacite">Capacité</string>
+    <string name="detail_capacite_format">%1$d places restantes sur %2$d</string>
+    <string name="detail_label_categorie">Catégorie</string>
+    <string name="detail_label_organisateur">Organisateur</string>
+    <string name="detail_btn_inscrire">M\'inscrire</string>
+    <string name="detail_inscription_succes">Demande d\'inscription envoyée !</string>
+    <string name="detail_evenement_non_disponible">Inscriptions fermées</string>
+
+    <!-- Mes inscriptions (Étudiant) -->
+    <string name="mes_inscriptions_titre">Mes inscriptions</string>
+    <string name="mes_inscriptions_vide">Vous n\'avez aucune inscription pour le moment.</string>
+    <string name="mes_inscriptions_btn_annuler">Annuler</string>
+    <string name="mes_inscriptions_confirm_titre">Annuler l\'inscription</string>
+    <string name="mes_inscriptions_confirm_message">Voulez-vous vraiment annuler votre inscription à « %1$s » ?</string>
+    <string name="mes_inscriptions_annulee_succes">Inscription annulée.</string>
+
+    <!-- Mes événements (Organisateur) -->
+    <string name="mes_evenements_titre">Mes événements</string>
+    <string name="mes_evenements_vide">Vous n\'avez créé aucun événement.</string>
+    <string name="mes_evenements_confirmes_format">%1$d / %2$d confirmés</string>
+    <string name="mes_evenements_btn_modifier">Modifier</string>
+    <string name="mes_evenements_btn_inscrits">Inscrits</string>
+    <string name="mes_evenements_fab_desc">Créer un événement</string>
+
+    <!-- Formulaire Créer / Modifier un événement -->
+    <string name="form_titre_creer">Créer un événement</string>
+    <string name="form_titre_modifier">Modifier l\'événement</string>
+    <string name="form_champ_titre">Titre</string>
+    <string name="form_champ_description">Description</string>
+    <string name="form_champ_lieu">Lieu</string>
+    <string name="form_label_categorie">Catégorie</string>
+    <string name="form_label_date_debut">Date et heure de début</string>
+    <string name="form_label_date_fin">Date et heure de fin</string>
+    <string name="form_choisir_date">Choisir la date et l\'heure</string>
+    <string name="form_champ_capacite">Capacité maximale</string>
+    <string name="form_btn_creer">Publier l\'événement</string>
+    <string name="form_btn_enregistrer">Enregistrer les modifications</string>
+    <string name="form_btn_annuler_evenement">Annuler l\'événement</string>
+    <string name="form_btn_supprimer_evenement">Supprimer l\'événement</string>
+    <string name="form_confirm_annuler_titre">Annuler l\'événement</string>
+    <string name="form_confirm_annuler_message">Cette action annulera l\'événement et toutes les inscriptions actives. Continuer ?</string>
+    <string name="form_confirm_supprimer_titre">Supprimer l\'événement</string>
+    <string name="form_confirm_supprimer_message">Voulez-vous supprimer définitivement cet événement ?</string>
+    <string name="form_succes_creation">Événement créé avec succès !</string>
+    <string name="form_succes_modification">Événement modifié avec succès !</string>
+    <string name="form_succes_annulation">Événement annulé.</string>
+    <string name="form_succes_suppression">Événement supprimé.</string>
+    <string name="form_err_titre_requis">Le titre est obligatoire</string>
+    <string name="form_err_lieu_requis">Le lieu est obligatoire</string>
+    <string name="form_err_categorie_requise">Veuillez sélectionner une catégorie</string>
+    <string name="form_err_date_debut_requise">Veuillez choisir une date de début</string>
+    <string name="form_err_date_fin_requise">Veuillez choisir une date de fin</string>
+    <string name="form_err_dates_ordre">La date de fin doit être postérieure à la date de début</string>
+    <string name="form_err_capacite_invalide">La capacité doit être un entier supérieur à 0</string>
+
+    <!-- Gestion des inscrits (Organisateur) -->
+    <string name="inscrits_titre_ecran">Gestion des inscrits</string>
+    <string name="inscrits_remplissage_format">%1$d / %2$d confirmés</string>
+    <string name="inscrits_vide">Aucun inscrit pour cet événement.</string>
+    <string name="inscrits_btn_confirmer">Confirmer</string>
+    <string name="inscrits_btn_refuser">Refuser</string>
+    <string name="inscrits_btn_present">Présent</string>
+    <string name="inscrits_btn_absent">Absent</string>
+    <string name="inscrits_statut_mis_a_jour">Statut mis à jour : %1$s</string>
+
+    <!-- Profil -->
+    <string name="profil_titre">Mon profil</string>
+    <string name="profil_label_nom">Nom</string>
+    <string name="profil_label_courriel">Courriel</string>
+    <string name="profil_label_role">Rôle</string>
+    <string name="profil_btn_deconnexion">Déconnexion</string>
+    <string name="profil_deconnecte">Vous avez été déconnecté.</string>
+
+    <!-- Libellés des statuts -->
+    <string name="statut_en_attente">En attente</string>
+    <string name="statut_confirmee">Confirmée</string>
+    <string name="statut_refusee">Refusée</string>
+    <string name="statut_annulee">Annulée</string>
+    <string name="statut_present">Présent</string>
+    <string name="statut_absent">Absent</string>
+    <string name="statut_publie">Publié</string>
+    <string name="statut_annule">Annulé</string>
+    <string name="statut_termine">Terminé</string>
+
+    <!-- Actions génériques de dialogue -->
+    <string name="action_oui">Confirmer</string>
+    <string name="action_non">Annuler</string>
+    <string name="action_fermer">Fermer</string>
+</resources>

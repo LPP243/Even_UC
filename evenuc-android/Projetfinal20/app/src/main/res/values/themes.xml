@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ProjetFinal20" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/evenuc_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/evenuc_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/evenuc_on_primary_container</item>
+        <item name="colorSecondary">@color/evenuc_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/evenuc_surface_bg</item>
+    </style>
+
+    <style name="Theme.ProjetFinal20" parent="Base.Theme.ProjetFinal20" />
+</resources>

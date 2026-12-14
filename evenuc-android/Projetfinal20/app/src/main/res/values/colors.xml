@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Palette ÉvénUC -->
+    <color name="evenuc_primary">#FF1E40AF</color>
+    <color name="evenuc_primary_dark">#FF1E3A8A</color>
+    <color name="evenuc_primary_container">#FFDBEAFE</color>
+    <color name="evenuc_on_primary_container">#FF1E3A8A</color>
+    <color name="evenuc_secondary">#FF0F766E</color>
+    <color name="evenuc_surface_bg">#FFF8FAFC</color>
+    <color name="evenuc_card_stroke">#FFE2E8F0</color>
+    <color name="evenuc_text_primary">#FF0F172A</color>
+    <color name="evenuc_text_secondary">#FF475569</color>
+
+    <!-- Statuts d'inscription -->
+    <color name="statut_en_attente">#FFF57C00</color>
+    <color name="statut_confirmee">#FF2E7D32</color>
+    <color name="statut_refusee">#FFD32F2F</color>
+    <color name="statut_annulee">#FF757575</color>
+    <color name="statut_present">#FF00695C</color>
+    <color name="statut_absent">#FF8E0000</color>
+
+    <!-- Statuts d'événement & places -->
+    <color name="statut_publie">#FF1565C0</color>
+    <color name="statut_annule">#FFC62828</color>
+    <color name="statut_termine">#FF546E7A</color>
+    <color name="badge_complet">#FFD32F2F</color>
+    <color name="badge_places_dispo">#FF2E7D32</color>
+</resources>
